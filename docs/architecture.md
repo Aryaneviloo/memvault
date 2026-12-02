@@ -94,7 +94,7 @@ Other models implement both identically — the interface supports both.
 
 **Why `EmbeddingStorageWrapper` instead of embedding inside backends?**
 Keeps backends as pure persistence. Embedding is opt-in.
-`pip install memvault` without `[local]` still works.
+`pip install memvault` includes local BGE embeddings by default.
 
 **Why `RetrievalResult` includes scores?**
 Explainability — callers can see why a memory was retrieved.

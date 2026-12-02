@@ -20,7 +20,7 @@ app = typer.Typer(
 console = Console()
 
 def _get_embedder() -> LocalEmbedder:
-    """Build the embedder, exiting cleanly if the [local] extra is missing."""
+    """Build the embedder."""
     try:
         return LocalEmbedder()
     except ImportError as e:

@@ -68,7 +68,7 @@ results = mc.recall("programming language preferences", user_id="alice")
 ### Install
 
 ```bash
-pip install "eviloomemvault[local]"
+pip install "eviloomemvault"
 ```
 
 ### Use as a library
@@ -158,8 +158,7 @@ memvault doctor
 ## Installation options
 
 ```bash
-pip install eviloomemvault                 # core: REST API + CLI
-pip install "eviloomemvault[local]"        # + local BGE embeddings (recommended)
+pip install eviloomemvault                 # includes local BGE embeddings
 pip install "eviloomemvault[postgres]"     # + PostgreSQL backend
 ```
 
@@ -304,7 +303,7 @@ performance work especially. Good first issues are labelled on the
 ```bash
 git clone https://github.com/Aryaneviloo/memvault.git
 cd memvault
-pip install -e ".[local,dev]"
+pip install -e ".[dev]"
 pytest
 ```
 

@@ -8,31 +8,20 @@
 
 ## Installation
 
-### Option 1: Library only (no local embeddings)
-
 ```bash
 pip install memvault
 ```
 
-You'll need to provide your own embedder or use the API mode.
+This includes local BGE-small embeddings by default (~130MB model downloaded on first use, cached locally). No API key required, runs entirely on your machine.
 
-### Option 2: With local BGE embeddings (recommended)
-
-```bash
-pip install memvault[local]
-```
-
-This downloads the BGE-small model (~130MB) on first use and
-caches it locally. No API key required, runs entirely on your machine.
-
-### Option 3: From source (development)
+### From source (development)
 
 ```bash
 git clone https://github.com/Aryaneviloo/memvault.git
 cd memvault
 python -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate
-pip install -e ".[local,dev]"
+pip install -e ".[dev]"
 ```
 
 ## Your first memory

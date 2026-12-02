@@ -1,14 +1,17 @@
 """Tests for Langchain adapter"""
 
-
 from datetime import datetime, timezone
 from unittest.mock import MagicMock, patch
 
-from langchain_core.messages import AIMessage, HumanMessage
+import pytest
 
-from memvault.core.models import MemoryItem, MemoryType
-from memvault.core.retrieval import RetrievalResult
-from memvault.integrations.langchain import MemVaultChatHistory, MemVaultRetriever
+pytest.importorskip("langchain_core")
+
+from langchain_core.messages import AIMessage, HumanMessage  # noqa: E402
+
+from memvault.core.models import MemoryItem, MemoryType  # noqa: E402
+from memvault.core.retrieval import RetrievalResult  # noqa: E402
+from memvault.integrations.langchain import MemVaultChatHistory, MemVaultRetriever  # noqa: E402
 
 NOW = datetime(2026, 1, 1, tzinfo=timezone.utc)
 
