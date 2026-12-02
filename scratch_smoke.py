@@ -1,4 +1,5 @@
 import os
+
 if os.path.exists("/tmp/smoke.db"):
     os.remove("/tmp/smoke.db")
 
@@ -54,6 +55,7 @@ n = mv.decay("u2", namespace="home")
 print("decayed:", n)
 
 from memvault import RuleBasedExtractor
+
 facts = mv.ingest(
     [{"role": "user", "content": "My name is Sam and I live in Pune."}],
     user_id="u3",
