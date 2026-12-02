@@ -1,11 +1,6 @@
-# was getting hf token warning without this
-import os
+import numpy as np
 
 from memvault.embeddings.base import BaseEmbedder
-
-os.environ.setdefault("HF_HUB_DISABLE_IMPLICIT_TOKEN", "1")
-
-import numpy as np  # noqa: E402
 
 # this prefix yields better results with the bge model
 BGE_QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
