@@ -4,6 +4,10 @@ All notable changes to MemVault are documented here.
 
 ## [Unreleased]
 
+### Changed
+- `embeddings/local.py`: swapped `sentence-transformers` for `fastembed` (ONNX runtime, no PyTorch). Local BGE-small embeddings now ship in core — `pip install eviloomemvault` includes them by default; the `[local]` extra and `sentence-transformers` dependency are removed. Install hint updated to `pip install 'eviloomemvault'`.
+- Dockerfile and CI: install from core extras only (no `.[local]`), model pre-download uses `fastembed`.
+
 ## [0.4.1] — 2026-11-22
 
 ### Fixed
